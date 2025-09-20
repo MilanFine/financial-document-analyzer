@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+
+# Virtual environment
+venv/
+env/
+fin-doc-analyzer/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# Uvicorn reload files
+*.pid
+
+# Data folder (optional, if you don't want uploaded files in Git)
+data/
